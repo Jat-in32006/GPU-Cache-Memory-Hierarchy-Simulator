@@ -1,0 +1,7 @@
+{
+  "l1": { "hits": 3, "misses": 19 },
+  "l2": { "hits": 1, "misses": 18 },
+  "global_accesses": 18,
+  "evictions": { "l1": 3, "l2": 0 },
+  "amat_cycles": 611.8
+}
